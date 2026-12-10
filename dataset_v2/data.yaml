@@ -1,0 +1,12 @@
+names:
+- Arte
+- Carta
+- Foliado
+- Nombre
+- Rareza comun
+- Rareza infrecuente
+- Rareza rara o mitica
+path: C:\Users\Tovar\mtg-pricer\dataset_v2
+test: test/images
+train: train/images
+val: valid/images
